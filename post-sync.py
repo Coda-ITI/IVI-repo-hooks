@@ -8,6 +8,7 @@ import os
 import sys
 import subprocess
 
+
 # --- Configuration ---
 # The directory of the Android app, relative to the repo root.
 ASSISTANT_DIR = "vendor/Coda_Assistant"
